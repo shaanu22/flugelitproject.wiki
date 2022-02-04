@@ -2,11 +2,11 @@
 # FLUGEL.IT TASK - S3 BUCKET/OBJECT CREATION AND VALIDATION
 
 
-This repository contains Terraform modules that deploy resources in AWS to demonstrate how you can use [Terratest](https://terratest.gruntwork.io/) to write automated tests for your AWS Terraform code. It fulfills the following requirements:
+This repository contains Terraform modules that deploy resources in AWS to demonstrate how you can use Terratest to write automated tests for your AWS Terraform code. It fulfills the following requirements:
 
 1. Create Terraform code to create an AWS S3 bucket with two files: test1.txt and test2.txt. The content of these files must be the timestamp when the code was executed.
 
-2. Using [Terratest](https://terratest.gruntwork.io/), create the test automation for the Terraform code, validating that both files and the bucket are created successfully. 
+2. Using Terratest, create the test automation for the Terraform code, validating that both files and the bucket are created successfully. 
 
 3. Setup GitHub Actions to run a pipeline to validate this code.
 
