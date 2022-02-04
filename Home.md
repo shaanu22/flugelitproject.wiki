@@ -25,7 +25,7 @@ The following steps are needed to complete the tasks listed above:
 
 3. Download your [AWS](https://aws.amazon.com/console/) account's keypair.
 
-4. Install [AWS](https://aws.amazon.com/console/) Command Line Interface (CLI) on your computer.
+4. Install [AWS](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) Command Line Interface (CLI) on your computer.
 
 5. Globally configure your AWS credentials by running `aws configure`  (on your command line) and entering your AWS credentials, OR set your environment variables with your credentials.
 
