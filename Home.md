@@ -8,7 +8,7 @@ This repository contains Terraform modules that deploy resources in AWS to demon
 
 2. Using [Terratest](https://terratest.gruntwork.io/), create the test automation for the Terraform code, validating that both files and the bucket are created successfully. 
 
-3. Setup Github Actions to run a pipeline to validate this code.
+3. Setup GitHub Actions to run a pipeline to validate this code.
 
 4. Publish your code in a public GitHub repository, and share a Pull Request with your code. Do not merge into master until the PR is approved.
 
@@ -64,6 +64,6 @@ Terratest runs all your terraform code in the same steps as those done by terraf
 
 
 ### SETTING UP GITHUB ACTION
-Based on your Github Workflow file content, Github Actions may require your AWS credentials, including region, access key ID, and secret access key. The values you provide for these keys will be the same as your AWS credentials.
+Based on your GitHub Workflow file content, GitHub Actions may require your AWS credentials, including region, access key ID, and secret access key. The values you provide for these keys will be the same as your AWS credentials.
 
-Your Github Workflow file may contain actions for the following - validate, init, format, plan, apply, and so on. It depends on the events and actions that you state in the file.
+Your GitHub Workflow file may contain actions for the following - validate, init, format, plan, apply, and so on. It depends on the events and actions that you state in the file.
